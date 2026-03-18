@@ -4,7 +4,7 @@ A Python command-line tool that pings network devices and logs their
 online/offline status to the terminal and a CSV file.
 
 Built to automate daily network monitoring at **Axim Government Hospital**
-in Ghana's Western Region, where 40+ clinical network nodes must be checked
+in Ghana's Western Region, where 50+ clinical network nodes must be checked
 manually each morning before patient services begin. Downtime on the EHR
 server or lab systems directly delays patient care.
 
@@ -126,6 +126,6 @@ Related projects in this portfolio:
 
 ## Author
 
-**Rhema** — IT Manager, Axim Government Hospital | PhD applicant  
-Ghana's Western Region | University of Wyoming  
-[github.com/your-username](https://github.com/your-username)
+**FrankBoabeng** — IT Manager, Axim Government Hospital | PhD applicant  
+Ghana's Western Region |
+[github.com/frankboabeng29](https://github.com/frankboabeng29)
