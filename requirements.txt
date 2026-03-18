@@ -1,0 +1,7 @@
+# Network Device Monitor — Dependencies
+#
+# This project uses Python standard library only.
+# No external packages need to be installed.
+#
+# Python 3.6+ required.
+# Works on Windows, macOS, and Linux.

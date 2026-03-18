@@ -1,0 +1,30 @@
+# Axim Government Hospital — Network Device List
+# Format: Device Name, IP Address
+# Lines starting with # are comments and are ignored.
+#
+# Replace these IP addresses with your actual device IPs.
+# Run: python monitor.py --devices devices.txt
+
+# ── Core infrastructure ──────────────────────────────────
+Main Router,          192.168.1.1
+Core Switch,          192.168.1.2
+Backup Switch,        192.168.1.3
+
+# ── Servers ──────────────────────────────────────────────
+EHR Server,           192.168.1.10
+Lab Information System, 192.168.1.11
+Radiology Server,     192.168.1.12
+Pharmacy Server,      192.168.1.13
+
+# ── Workstations ─────────────────────────────────────────
+Reception Terminal 1, 192.168.1.20
+Reception Terminal 2, 192.168.1.21
+EHR Terminal - Ward A, 192.168.1.22
+EHR Terminal - Ward B, 192.168.1.23
+Lab Workstation,      192.168.1.30
+Pharmacy Terminal,    192.168.1.31
+
+# ── Network devices ───────────────────────────────────────
+Wi-Fi Access Point 1, 192.168.1.50
+Wi-Fi Access Point 2, 192.168.1.51
+Network Printer,      192.168.1.60
