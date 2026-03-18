@@ -19,8 +19,8 @@ Pharmacy Server,      192.168.1.13
 # ── Workstations ─────────────────────────────────────────
 Reception Terminal 1, 192.168.1.20
 Reception Terminal 2, 192.168.1.21
-EHR Terminal - Ward A, 192.168.1.22
-EHR Terminal - Ward B, 192.168.1.23
+EHR Terminal - Male Ward, 192.168.1.22
+EHR Terminal - Female Ward, 192.168.1.23
 Lab Workstation,      192.168.1.30
 Pharmacy Terminal,    192.168.1.31
 
